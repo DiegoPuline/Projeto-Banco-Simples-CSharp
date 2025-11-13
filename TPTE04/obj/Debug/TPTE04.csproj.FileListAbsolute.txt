@@ -1,0 +1,14 @@
+C:\Users\diego\source\repos\TPTE04\TPTE04\bin\Debug\TPTE04.exe.config
+C:\Users\diego\source\repos\TPTE04\TPTE04\bin\Debug\TPTE04.exe
+C:\Users\diego\source\repos\TPTE04\TPTE04\bin\Debug\TPTE04.pdb
+C:\Users\diego\source\repos\TPTE04\TPTE04\obj\Debug\TPTE04.csproj.AssemblyReference.cache
+C:\Users\diego\source\repos\TPTE04\TPTE04\obj\Debug\TPTE04.csproj.CoreCompileInputs.cache
+C:\Users\diego\source\repos\TPTE04\TPTE04\obj\Debug\TPTE04.exe
+C:\Users\diego\source\repos\TPTE04\TPTE04\obj\Debug\TPTE04.pdb
+C:\Users\diego\OneDrive\Documentos\Coding\C#\TPTE4\TPTE04\bin\Debug\TPTE04.exe.config
+C:\Users\diego\OneDrive\Documentos\Coding\C#\TPTE4\TPTE04\bin\Debug\TPTE04.exe
+C:\Users\diego\OneDrive\Documentos\Coding\C#\TPTE4\TPTE04\bin\Debug\TPTE04.pdb
+C:\Users\diego\OneDrive\Documentos\Coding\C#\TPTE4\TPTE04\obj\Debug\TPTE04.csproj.AssemblyReference.cache
+C:\Users\diego\OneDrive\Documentos\Coding\C#\TPTE4\TPTE04\obj\Debug\TPTE04.csproj.CoreCompileInputs.cache
+C:\Users\diego\OneDrive\Documentos\Coding\C#\TPTE4\TPTE04\obj\Debug\TPTE04.exe
+C:\Users\diego\OneDrive\Documentos\Coding\C#\TPTE4\TPTE04\obj\Debug\TPTE04.pdb
